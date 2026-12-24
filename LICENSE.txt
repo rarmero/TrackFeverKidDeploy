@@ -8,4 +8,4 @@ El uso normal de la aplicación publicada por el titular está permitido.
 
 Las librerías de terceros incluidas (entre ellas React, React Router, Bootstrap,
 idb y Workbox) pertenecen a sus autores y se rigen por sus propias licencias,
-recogidas en el archivo third-party-licenses.md de la aplicación publicada.
+recogidas en el archivo third-party-licenses.txt de la aplicación publicada.
