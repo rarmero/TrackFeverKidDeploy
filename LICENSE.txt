@@ -1,0 +1,11 @@
+TrackFiebre
+© 2026 Rafael Carrión. Todos los derechos reservados.
+
+No se concede ningún permiso para usar, copiar, modificar, distribuir ni crear
+obras derivadas de este software o de su código, en todo o en parte, sin la
+autorización previa y por escrito del titular, salvo lo que permita la ley.
+El uso normal de la aplicación publicada por el titular está permitido.
+
+Las librerías de terceros incluidas (entre ellas React, React Router, Bootstrap,
+idb y Workbox) pertenecen a sus autores y se rigen por sus propias licencias,
+recogidas en el archivo third-party-licenses.md de la aplicación publicada.
